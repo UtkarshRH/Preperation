@@ -1,7 +1,7 @@
 let nums = [1, 2, 3, 4, 5];
 target = 9;
 
-// Brute force 
+// Brute force
 
 function findTarget(nums, target) {
   for (let i = 0; i < nums.length; i++) {
@@ -18,7 +18,7 @@ console.log(findTarget(nums, target));
 
 // TC: O(n^2) and SC O(1)
 
-// Optimize approch 
+// Optimize approch
 
 function findTarget(nums, target) {
   for (let i = 0; i < nums.length; i++) {
